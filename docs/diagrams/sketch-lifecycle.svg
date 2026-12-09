@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="570" viewBox="0 0 1400 570" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive" role="img" aria-label="AirflowCluster lifecycle">
+<title>AirflowCluster lifecycle</title>
+<rect x="0" y="0" width="1400" height="570" rx="14" fill="#fffdf8"/>
+<polygon points="349.3,116.6 680.6,116.3 680.1,184.6 348.2,185.1" fill="#ececec"/>
+<path d="M348.9,117.1 Q515.2,115.7 681.6,118.7 M349.2,118.3 Q516.0,117.6 682.7,118.2 M680.8,113.6 Q680.3,149.0 679.2,184.5 M680.7,113.4 Q680.7,149.5 680.2,185.6 M681.2,184.5 Q515.7,185.8 350.1,185.0 M682.4,185.0 Q515.8,184.2 349.3,185.8 M350.1,186.9 Q351.1,151.1 350.5,115.2 M349.2,185.9 Q349.8,150.4 350.6,114.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="515.0" y="140.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">install</text>
+<text x="515.0" y="164.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">AirflowCluster document</text>
+<polygon points="718.2,118.7 1051.1,118.3 1051.5,184.4 720.8,185.5" fill="#fdf0c4"/>
+<path d="M718.4,119.0 Q885.1,116.0 1051.8,118.4 M718.1,118.3 Q885.5,117.2 1052.9,118.7 M1048.9,116.4 Q1049.9,151.7 1049.3,187.0 M1050.6,115.6 Q1049.4,151.6 1049.4,187.6 M1050.4,186.0 Q884.7,187.3 718.9,185.9 M1050.1,184.8 Q884.6,187.6 719.0,186.1 M719.4,185.8 Q719.0,151.2 720.2,116.6 M719.8,185.5 Q720.3,151.8 720.1,118.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="885.0" y="151.6" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">ADMITTED</text>
+<path d="M687.0,151.7 Q700.1,151.5 713.2,151.0 M687.4,152.1 Q700.4,151.7 713.4,151.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.9,157.3 Q706.8,154.2 712.6,151.2 M701.0,157.1 Q706.8,154.1 712.6,151.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M700.9,145.8 Q706.8,148.9 712.6,151.9 M701.0,145.7 Q706.9,148.5 712.9,151.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<polygon points="166.4,275.1 494.9,273.1 493.3,355.3 164.4,355.9" fill="#fbd5d5"/>
+<path d="M160.6,274.1 Q328.2,273.5 495.7,272.3 M160.6,273.2 Q328.7,274.7 496.7,273.9 M494.3,272.7 Q495.0,315.8 495.1,359.0 M494.4,272.8 Q494.6,315.9 496.1,359.1 M497.7,356.9 Q329.7,359.2 161.7,355.8 M497.8,356.4 Q330.1,357.4 162.5,357.9 M166.0,360.3 Q164.5,314.4 164.4,268.6 M164.3,360.9 Q165.1,315.4 165.9,269.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="330.0" y="303.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">DENIED</text>
+<text x="330.0" y="328.2" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">no deployments stored</text>
+<polygon points="535.6,274.3 863.3,273.8 866.6,358.0 536.0,356.8" fill="#d5f0da"/>
+<path d="M533.9,273.8 Q701.6,272.7 869.2,272.9 M535.3,273.6 Q701.3,270.9 867.4,272.3 M864.2,270.2 Q865.5,315.3 866.1,360.5 M865.1,268.7 Q864.2,314.9 863.9,361.1 M867.0,357.7 Q699.5,358.5 532.0,356.2 M866.7,356.3 Q699.1,356.8 531.5,356.4 M534.7,357.3 Q534.8,313.8 535.2,270.4 M535.9,357.4 Q534.5,313.5 535.1,269.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="303.7" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">PLANNED</text>
+<text x="700.0" y="328.2" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">6 Pending Deployments</text>
+<polygon points="904.8,271.9 1233.0,274.3 1233.7,356.8 905.9,357.1" fill="#ececec"/>
+<path d="M903.8,273.7 Q1070.0,272.0 1236.2,273.3 M903.2,273.7 Q1070.1,275.0 1237.1,273.3 M1235.2,269.5 Q1235.2,314.3 1235.0,359.1 M1235.1,269.4 Q1234.7,314.3 1236.0,359.1 M1238.9,357.9 Q1071.8,359.2 904.7,356.1 M1238.6,355.9 Q1071.0,354.9 903.4,355.9 M904.2,360.5 Q905.6,314.6 905.4,268.7 M906.0,359.4 Q906.0,314.4 906.0,269.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="1070.0" y="295.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">DELETED</text>
+<text x="1070.0" y="319.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">finalizer</text>
+<text x="1070.0" y="336.6" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">astroplane.example/finalizer</text>
+<polygon points="537.0,446.2 863.6,444.6 865.1,511.4 533.8,511.3" fill="#d6e6fb"/>
+<path d="M532.2,444.7 Q698.1,445.4 864.0,444.5 M532.1,443.9 Q699.1,447.5 866.1,445.5 M864.0,445.1 Q864.4,478.7 864.5,512.2 M865.9,445.2 Q864.5,478.7 864.5,512.3 M866.4,511.0 Q699.5,514.0 532.6,511.8 M868.2,512.3 Q700.6,509.6 532.9,511.1 M534.9,511.9 Q534.6,477.1 535.1,442.4 M534.2,512.3 Q533.7,476.4 534.4,440.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="700.0" y="467.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">upgrade</text>
+<text x="700.0" y="491.7" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">local image tag → release r2</text>
+<path d="M746.7,191.7 Q620.9,227.9 495.7,265.9 M747.0,192.1 Q621.8,230.7 495.6,265.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M505.4,257.0 Q500.8,261.6 496.2,266.2 M505.6,257.8 Q500.6,262.1 495.6,266.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M508.8,268.5 Q502.4,267.3 495.9,266.1 M509.2,268.1 Q502.8,267.2 496.3,266.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="621.6" y="214.1" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">egress fails</text>
+<path d="M839.0,191.9 Q797.3,229.3 754.7,265.6 M839.4,191.8 Q796.8,228.3 754.9,265.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M760.7,254.3 Q757.9,260.1 755.1,265.9 M760.3,253.8 Q757.7,259.8 755.3,265.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M768.3,262.6 Q761.7,264.6 755.1,266.5 M767.7,262.2 Q761.5,264.1 755.2,266.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="797.2" y="214.1" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">local images + pack path pass</text>
+<path d="M871.6,315.0 Q884.5,314.7 897.3,314.7 M871.9,314.4 Q884.6,314.5 897.4,314.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M886.4,320.7 Q892.3,317.9 898.2,315.1 M886.6,320.6 Q892.2,318.0 897.8,315.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M886.5,309.5 Q892.0,312.4 897.6,315.3 M886.4,309.6 Q892.3,312.1 898.3,314.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="885.0" y="300.0" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">delete</text>
+<path d="M700.0,364.3 Q700.1,401.3 700.4,438.3 M700.5,364.1 Q700.9,400.8 700.3,437.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M694.0,426.1 Q696.8,432.1 699.7,438.2 M694.5,426.3 Q697.4,432.1 700.2,437.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M705.9,426.4 Q702.9,432.1 700.0,437.9 M705.3,426.4 Q702.6,432.0 699.8,437.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M705.9,375.3 Q703.0,369.8 700.2,364.3 M705.6,375.6 Q702.9,369.8 700.2,364.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M694.5,375.2 Q697.1,369.5 699.7,363.7 M694.2,375.6 Q696.8,369.6 699.6,363.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<text x="738.4" y="400.9" font-size="13.5" text-anchor="middle" dominant-baseline="central" fill="#5f6368" font-weight="400">upgrade</text>
+<text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">AirflowCluster lifecycle</text>
+<text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Ready stays false. Planned is the admitted phase.</text>
+</svg>
